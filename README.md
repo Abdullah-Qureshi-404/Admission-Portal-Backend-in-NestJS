@@ -416,12 +416,3 @@ If you see postgres auth error:
 - Use field name `images`
 - Max files currently set to 10
 
-## 14. Frontend Note
-
-This repository also has an optional frontend app in `frontend/` (Vite + React), which runs separately from backend.
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
